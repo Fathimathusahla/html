@@ -42,6 +42,12 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     elseif ($attper >= 86 && $attper < 91) {
        echo "<br>" . $attper . " = Attendance mark 7 Marks";
     }
+	elseif ($attper >= 83 && $attper < 86) {
+       echo "<br>" . $attper . " = Attendance mark 5 Marks";
+    }
+	elseif ($attper >= 73 && $attper < 82) {
+       echo "<br>" . $attper . " = Attendance mark 3 Marks";
+    }
     else {
         echo "<br>" . $attper . " = Attendance mark";
     }
