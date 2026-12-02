@@ -96,9 +96,24 @@ if(isset($_POST['submit']))
     {
         $errors[] = "Password is required";
     }
-    elseif(strlen($password) < 8)
+    else
+    {
+    if(strlen($password) < 8)
     {
         $errors[] = "Password must contain at least 8 characters";
+    }
+    if(!preg_match("/^[A-Z]/", $password));
+    {
+	 $errors[] = "Password must strating with a capital letter";
+    }
+    if(!preg_match("/[!@#$%^&*(),.?\"{}|<>_\-]/", $password));
+    {
+	$errors[] = "Password must contain one special character";
+    }
+    if(!preg_match("/[0-9]/", $password));
+    {
+	$errors[] = "Password  contain atleast one number";
+    }
     }
     if(!empty($errors))
     {
